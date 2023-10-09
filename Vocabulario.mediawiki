@@ -1,0 +1,12 @@
+== Vocabulario ==
+
+La longitud máxima de las palabras de vocabulario es de 4 letras en '''QUILL''', y de 5 letras en los demás sistemas. Esto supone que cualquier palabra introducida en una orden desde el teclado, será reducida por el intérprete a sus 4 ó 5 primeras letras, para su comparación con las palabras del vocabulario de la aventura.
+
+El sistema '''PAW''', introdujo la distinción de las palabras de vocabulario por tipo, permitiendo (y obligando) que el programador indique el tipo de cada palabra que añada al vocabulario, eligiendo uno de entre los siguientes 7 tipos: verbo, adverbio, nombre (sustantivo), adjetivo, preposición, conjunción y pronombre.
+
+Esta característica fue heredada por los sucesores de '''PAW''': '''SWAN''' y '''DAAD'''. Mientras que '''QUILL''', no hace distinción entre las palabras de vocabulario por su tipo (podríamos decir, que '''QUILL''' sólo soporta un único tipo de palabras de vocabulario).
+
+Cada palabra de vocabulario solamente debería aparecer una vez en la tabla de vocabulario<ref>En realidad, Cozumel tiene su primera palabra de vocabulario repetida: ''abajo'', incluso en las plataformas de 8 bits.</ref>, para impedir que se le pueda asignar más de un tipo de palabra de vocabulario a la misma palabra. Pero se pueden definir nombres que puedan actuar también como verbos, cuando la orden no incluye ningún verbo, dándoles un número de palabra menor que 20 <ref>Paws PC, sección VOC</ref>.
+
+=== Notas ===
+<references/>
