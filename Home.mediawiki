@@ -1,0 +1,22 @@
+== Guía unificada de los sistemas de creación de aventuras conversacionales ==
+
+:: El propósito de esta guía es servir como referencia del funcionamiento a nivel técnico de los sistemas de creación de aventuras conversacionales '''quill''', '''PAW''', '''swan''' y '''DAAD''', mostrando diferencias entre los diferentes sistemas, versiones y plataformas de los mismos, y sobre todo documentar características previamente no documentadas de ellos.
+
+=== Secciones ===
+* [[Vocabulario]]
+* [[Banderas]]
+* [[Mensajes del sistema]]
+* Condactos
+** Condiciones
+** Acciones
+*** [[ANYKEY]]
+*** [[CLS]]
+*** [[INVEN]]
+*** [[PROCESS]] ''num_proceso''
+*** [[SKIP]] ''salto''
+*** [[SWAP]] ''num_objeto'' ''num_objeto''
+*** [[TIME]]
+*** [[WINDOW]]
+* [[Ejecución]]
+
+=== Bibliografía ===
